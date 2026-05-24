@@ -68,37 +68,37 @@
           Botões
         </h2>
         <p class="mb-6 text-sm text-neutral-500 dark:text-neutral-400">
-          Variantes: Primary, Secondary/Tonal, Outline, Text e Icon
+          Variantes: Primary, Secondary/Tonal, Outline, Text, Icon e Loading
         </p>
         <div class="flex flex-wrap items-center gap-4">
           <!-- Primary -->
           <button
-            class="bg-primary-500 hover:bg-primary-600 active:bg-primary-700 focus:ring-primary-400 rounded-full px-6 py-2.5 font-semibold text-white transition-colors focus:ring-2 focus:ring-offset-2 focus:outline-none disabled:cursor-not-allowed disabled:opacity-50"
+            class="bg-primary-500 hover:bg-primary-600 active:bg-primary-700 focus:ring-primary-400 cursor-pointer rounded-full px-6 py-2.5 font-semibold text-white transition-colors focus:ring-2 focus:ring-offset-2 focus:outline-none disabled:cursor-not-allowed disabled:opacity-50"
           >
             Primary
           </button>
           <!-- Secondary / Tonal -->
           <button
-            class="bg-primary-100 hover:bg-primary-200 active:bg-primary-300 text-primary-800 focus:ring-primary-300 dark:bg-primary-900 dark:text-primary-200 dark:hover:bg-primary-800 rounded-full px-6 py-2.5 font-semibold transition-colors focus:ring-2 focus:ring-offset-2 focus:outline-none"
+            class="bg-primary-100 hover:bg-primary-200 active:bg-primary-300 text-primary-800 focus:ring-primary-300 dark:bg-primary-900 dark:text-primary-200 dark:hover:bg-primary-800 cursor-pointer rounded-full px-6 py-2.5 font-semibold transition-colors focus:ring-2 focus:ring-offset-2 focus:outline-none"
           >
             Secondary
           </button>
           <!-- Outline -->
           <button
-            class="border-primary-500 text-primary-600 hover:bg-primary-50 active:bg-primary-100 focus:ring-primary-400 dark:text-primary-300 dark:hover:bg-primary-900 rounded-full border-2 px-6 py-2.5 font-semibold transition-colors focus:ring-2 focus:ring-offset-2 focus:outline-none"
+            class="border-primary-500 text-primary-600 hover:bg-primary-50 active:bg-primary-100 focus:ring-primary-400 dark:text-primary-300 dark:hover:bg-primary-900 cursor-pointer rounded-full border-2 px-6 py-2.5 font-semibold transition-colors focus:ring-2 focus:ring-offset-2 focus:outline-none"
           >
             Outline
           </button>
           <!-- Text -->
           <button
-            class="text-primary-600 hover:bg-primary-50 active:bg-primary-100 focus:ring-primary-300 dark:text-primary-300 dark:hover:bg-primary-900 rounded-full px-6 py-2.5 font-semibold transition-colors focus:ring-2 focus:outline-none"
+            class="text-primary-600 hover:bg-primary-50 active:bg-primary-100 focus:ring-primary-300 dark:text-primary-300 dark:hover:bg-primary-900 cursor-pointer rounded-full px-6 py-2.5 font-semibold transition-colors focus:ring-2 focus:outline-none"
           >
             Text
           </button>
           <!-- Icon -->
           <button
             aria-label="Favoritar"
-            class="bg-primary-100 hover:bg-primary-200 text-primary-700 focus:ring-primary-400 dark:bg-primary-900 dark:text-primary-300 flex h-10 w-10 items-center justify-center rounded-full transition-colors focus:ring-2 focus:outline-none"
+            class="bg-primary-100 hover:bg-primary-200 text-primary-700 focus:ring-primary-400 dark:bg-primary-900 dark:text-primary-300 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full transition-colors focus:ring-2 focus:outline-none"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -114,6 +114,34 @@
                 d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
               />
             </svg>
+          </button>
+          <!-- Loading -->
+          <button
+            disabled
+            aria-busy="true"
+            class="bg-primary-500 inline-flex cursor-not-allowed items-center gap-2 rounded-full px-6 py-2.5 font-semibold text-white opacity-75"
+          >
+            <svg
+              class="h-4 w-4 animate-spin"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <circle
+                class="opacity-25"
+                cx="12"
+                cy="12"
+                r="10"
+                stroke="currentColor"
+                stroke-width="4"
+              />
+              <path
+                class="opacity-75"
+                fill="currentColor"
+                d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"
+              />
+            </svg>
+            Salvando...
           </button>
           <!-- Disabled -->
           <button
@@ -137,17 +165,17 @@
             class="border-primary-300 dark:border-primary-700 inline-flex overflow-hidden rounded-full border"
           >
             <button
-              class="bg-primary-500 focus:ring-primary-400 px-5 py-2 text-sm font-semibold text-white focus:ring-2 focus:outline-none focus:ring-inset"
+              class="bg-primary-500 focus:ring-primary-400 cursor-pointer px-5 py-2 text-sm font-semibold text-white focus:ring-2 focus:outline-none focus:ring-inset"
             >
               Facial
             </button>
             <button
-              class="text-primary-700 hover:bg-primary-50 dark:text-primary-300 dark:hover:bg-primary-900 focus:ring-primary-400 px-5 py-2 text-sm font-semibold focus:ring-2 focus:outline-none focus:ring-inset"
+              class="text-primary-700 hover:bg-primary-50 dark:text-primary-300 dark:hover:bg-primary-900 focus:ring-primary-400 cursor-pointer px-5 py-2 text-sm font-semibold focus:ring-2 focus:outline-none focus:ring-inset"
             >
               Corporal
             </button>
             <button
-              class="text-primary-700 hover:bg-primary-50 dark:text-primary-300 dark:hover:bg-primary-900 focus:ring-primary-400 px-5 py-2 text-sm font-semibold focus:ring-2 focus:outline-none focus:ring-inset"
+              class="text-primary-700 hover:bg-primary-50 dark:text-primary-300 dark:hover:bg-primary-900 focus:ring-primary-400 cursor-pointer px-5 py-2 text-sm font-semibold focus:ring-2 focus:outline-none focus:ring-inset"
             >
               Depilação
             </button>
@@ -219,7 +247,7 @@
           Controles de Formulário
         </h2>
         <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
-          <!-- Input Text -->
+          <!-- Input Text — estado normal -->
           <div class="flex flex-col gap-1.5">
             <label
               for="input-name"
@@ -232,18 +260,46 @@
               placeholder="Ex: Marcia Rosanelli"
               class="focus:ring-primary-400 focus:border-primary-400 rounded-xl border border-neutral-300 bg-white px-4 py-2.5 text-sm text-neutral-900 placeholder-neutral-400 transition focus:ring-2 focus:outline-none dark:border-neutral-600 dark:bg-neutral-800 dark:text-neutral-100 dark:placeholder-neutral-500"
             />
+            <p
+              class="min-h-[1.25rem] text-xs text-neutral-400 dark:text-neutral-500"
+            ></p>
           </div>
 
-          <!-- Select -->
+          <!-- Input Text — estado de erro -->
+          <div class="flex flex-col gap-1.5">
+            <label
+              for="input-name-error"
+              class="text-sm font-semibold text-neutral-700 dark:text-neutral-300"
+              >Nome completo <span class="text-red-500">*</span></label
+            >
+            <input
+              id="input-name-error"
+              type="text"
+              value="Ma"
+              aria-invalid="true"
+              aria-describedby="input-name-error-msg"
+              class="rounded-xl border border-red-400 bg-white px-4 py-2.5 text-sm text-neutral-900 placeholder-neutral-400 transition focus:ring-2 focus:ring-red-300 focus:outline-none dark:border-red-500 dark:bg-neutral-800 dark:text-neutral-100"
+            />
+            <p
+              id="input-name-error-msg"
+              class="min-h-[1.25rem] text-xs text-red-500"
+            >
+              O nome deve ter pelo menos 3 caracteres.
+            </p>
+          </div>
+
+          <!-- Select — estado de erro -->
           <div class="flex flex-col gap-1.5">
             <label
               for="select-service"
               class="text-sm font-semibold text-neutral-700 dark:text-neutral-300"
-              >Serviço</label
+              >Serviço <span class="text-red-500">*</span></label
             >
             <select
               id="select-service"
-              class="focus:ring-primary-400 focus:border-primary-400 rounded-xl border border-neutral-300 bg-white px-4 py-2.5 text-sm text-neutral-900 transition focus:ring-2 focus:outline-none dark:border-neutral-600 dark:bg-neutral-800 dark:text-neutral-100"
+              aria-invalid="true"
+              aria-describedby="select-service-error-msg"
+              class="rounded-xl border border-red-400 bg-white px-4 py-2.5 text-sm text-neutral-900 transition focus:ring-2 focus:ring-red-300 focus:outline-none dark:border-red-500 dark:bg-neutral-800 dark:text-neutral-100"
             >
               <option value="">Selecione um serviço</option>
               <option>Limpeza de Pele</option>
@@ -252,9 +308,15 @@
               <option>Peeling de Diamante</option>
               <option>Depilação</option>
             </select>
+            <p
+              id="select-service-error-msg"
+              class="min-h-[1.25rem] text-xs text-red-500"
+            >
+              Selecione um serviço para continuar.
+            </p>
           </div>
 
-          <!-- Datepicker (estrutura visual) -->
+          <!-- Datepicker — estado normal -->
           <div class="flex flex-col gap-1.5">
             <label
               for="input-date"
@@ -268,10 +330,13 @@
                 class="focus:ring-primary-400 focus:border-primary-400 w-full rounded-xl border border-neutral-300 bg-white px-4 py-2.5 text-sm text-neutral-900 transition focus:ring-2 focus:outline-none dark:border-neutral-600 dark:bg-neutral-800 dark:text-neutral-100"
               />
             </div>
+            <p
+              class="min-h-[1.25rem] text-xs text-neutral-400 dark:text-neutral-500"
+            ></p>
           </div>
 
           <!-- Slider -->
-          <div class="flex flex-col gap-1.5">
+          <div class="flex flex-col gap-1.5" style="margin-top: 0">
             <label
               for="slider-intensity"
               class="text-sm font-semibold text-neutral-700 dark:text-neutral-300"
